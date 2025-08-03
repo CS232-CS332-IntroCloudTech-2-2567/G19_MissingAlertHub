@@ -1,0 +1,6 @@
+[submodule "cs232-prototype"]
+	path = cs232-prototype
+	url = https://github.com/santuch/cs232-prototype.git
+[submodule "missing-alert-hub"]
+	path = missing-alert-hub
+	url = https://github.com/tewff14/missing-alert-hub.git
